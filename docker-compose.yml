@@ -1,0 +1,11 @@
+services:
+  openverify:
+    build: .
+    image: openverify:latest
+    ports:
+      - "8080:8080"
+    environment:
+      - OPENVERIFY_API_KEY=${OPENVERIFY_API_KEY:-}
+      - OPENVERIFY_PROXY=${OPENVERIFY_PROXY:-}
+    command: ["serve", "--addr", ":8080", "--concurrency", "50"]
+    restart: unless-stopped

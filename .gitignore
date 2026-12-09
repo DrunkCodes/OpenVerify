@@ -1,0 +1,21 @@
+# Binaries & build artifacts
+openverify
+openverify.exe
+bin/
+dist/
+*.exe
+*.out
+coverage.txt
+
+# Local env & data
+.env
+.env.local
+*.csv
+*.jsonl
+!examples/*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
