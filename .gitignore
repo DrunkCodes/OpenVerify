@@ -1,6 +1,6 @@
 # Binaries & build artifacts
-openverify
-openverify.exe
+/openverify
+/openverify.exe
 bin/
 dist/
 *.exe
